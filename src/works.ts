@@ -11,6 +11,8 @@ export type Work = {
   year: number;
   /** Light the painting throws on the wall around it, taken from its ground. */
   glow: string;
+  /** How far across the painting to centre the tall crop on the opening screen, in %. */
+  focus?: number;
   /** The artist's own caption. */
   note?: string;
   views: View[];
@@ -76,6 +78,7 @@ export const works: Work[] = [
     size: [70, 70],
     year: 2026,
     glow: "#8b55f5",
+    focus: 22,
     views: [
       view("regal-stillness", 841, 849, "A seated figure in a pink jacket and black trousers beside a bowl of green fruit, against violet"),
       view("regal-stillness-2", 1080, 1080, "Close view of the face, silver cross and pink lapels"),
@@ -90,6 +93,7 @@ export const works: Work[] = [
     size: [72, 72],
     year: 2026,
     glow: "#c98f86",
+    focus: 52,
     note: "When the unusual becomes a normal thing, then there's a default. There are so many lessons you must be willing to learn in this life. But I will advise you to keep peace and love on your top lists. We mustn't agree on some things based on individual differences, but then again, be benevolent not only to others but to yourself.",
     views: [
       view("faith", 815, 756, "A woman in a red headscarf and gold hoop looks down, her violet and red robe marked with white blossoms"),
@@ -104,6 +108,7 @@ export const works: Work[] = [
     size: [68, 111],
     year: 2026,
     glow: "#5a57b8",
+    focus: 45,
     note: "“One thing I ask from the Lord, this only do I seek: that I may dwell in the house of the Lord all the days of my life, to gaze on the beauty of the Lord and to seek him in his temple.” Psalm 27:4",
     views: [
       view("the-psalmist", 876, 1309, "A woman in red plays the cello on a pale sofa, a violet book titled The Psalmist beside her"),
@@ -118,6 +123,7 @@ export const works: Work[] = [
     size: [60, 107],
     year: 2026,
     glow: "#7a4dff",
+    focus: 50,
     views: [
       view("eseoghene", 702, 1278, "A standing figure in a dark red cap, grey top and black trousers patterned with red tulips holds a yellow rosary"),
       view("eseoghene-2", 1080, 1440, "Close view of the face and dark red cap"),
@@ -131,6 +137,7 @@ export const works: Work[] = [
     size: [69, 84],
     year: 2026,
     glow: "#a3921c",
+    focus: 62,
     views: [
       view("letter-to-myself", 842, 910, "A person writes in an open book by the light of a glowing yellow lamp"),
       view("letter-to-myself-2", 1080, 1148, "Close view of the lamp and the lit side of the figure"),
@@ -145,6 +152,7 @@ export const works: Work[] = [
     size: [107, 92],
     year: 2026,
     glow: "#a764ea",
+    focus: 78,
     views: [
       view("regal-stillness-ii", 835, 719, "A figure in a white top hat and orange jacket sits cross-legged in a blue chair, holding a staff, against lilac"),
       view("regal-stillness-ii-2", 1080, 964, "Close view of the face and white top hat"),

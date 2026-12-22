@@ -39,7 +39,7 @@ export default function Enquire() {
       <input id="name" autoComplete="name" required value={name} onChange={(e) => setName(e.target.value)} />
       <label htmlFor="message">Your message</label>
       <textarea id="message" rows={4} required value={message} onChange={(e) => setMessage(e.target.value)} />
-      <button className="pill solid">Copy message and open Instagram</button>
+      <button className="paint">Copy message and open Instagram</button>
       <div role="status">
         {sent === "copied" && <p>Message copied. Paste it into the Instagram chat to send it.</p>}
         {sent === "manual" && (

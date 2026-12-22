@@ -53,7 +53,7 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
       >
         {at && work && (
           <>
-            <button className="viewer-close" onClick={() => dialog.current?.close()}>Close</button>
+            <button className="viewer-close stroke-link" onClick={() => dialog.current?.close()}>Close</button>
             <div className="viewer-stage">
               <Picture key={work.views[at.view].src} view={work.views[at.view]} eager />
             </div>
@@ -77,7 +77,7 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
               </div>
               <div className="viewer-actions">
                 <a
-                  className="pill solid"
+                  className="paint"
                   href="#enquire"
                   onClick={() => {
                     choose(work.title);
@@ -86,8 +86,8 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
                 >
                   Enquire about this work
                 </a>
-                <button className="text-button" onClick={() => go(-1)}>Previous</button>
-                <button className="text-button" onClick={() => go(1)}>Next</button>
+                <button className="stroke-link" onClick={() => go(-1)}>Previous</button>
+                <button className="stroke-link" onClick={() => go(1)}>Next</button>
               </div>
             </div>
           </>
