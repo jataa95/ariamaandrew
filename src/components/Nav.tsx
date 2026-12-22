@@ -44,7 +44,7 @@ export default function Nav() {
 
   useEffect(() => {
     document.documentElement.classList.toggle("menu-open", open);
-    const wide = matchMedia("(min-width: 1180px)");
+    const wide = matchMedia("(min-width: 1280px)");
     const close = () => setOpen(false);
     wide.addEventListener("change", close);
     return () => wide.removeEventListener("change", close);

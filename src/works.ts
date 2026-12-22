@@ -11,6 +11,8 @@ export type Work = {
   year: number;
   /** Light the painting throws on the wall around it, taken from its ground. */
   glow: string;
+  /** Room colour on the opening screen: the painting's ground, deep enough for white type. */
+  ground: string;
   /** How far across the painting to centre the tall crop on the opening screen, in %. */
   focus?: number;
   /** The artist's own caption. */
@@ -33,6 +35,7 @@ export const works: Work[] = [
     size: [107, 138],
     year: 2026,
     glow: "#2a14ff",
+    ground: "#170ca6",
     views: [
       view("vine", 829, 1083, "A tall woman in a wide-brimmed hat and long blue gown holds three red roses against a deep blue ground"),
       view("vine-2", 1080, 1335, "The woman in blue from the waist up, with hat, pearl pendant and roses"),
@@ -47,6 +50,7 @@ export const works: Work[] = [
     size: [92, 120],
     year: 2026,
     glow: "#d9402f",
+    ground: "#8f1b17",
     views: [
       view("united-in-spirit", 817, 1080, "Four women in orange dresses and sheer dotted capes lean together against a red ground, one with an arm raised"),
       view("united-in-spirit-2", 1080, 1307, "Close view of the woman on the left and her sheer cape with green dots"),
@@ -62,6 +66,7 @@ export const works: Work[] = [
     size: [82, 92],
     year: 2026,
     glow: "#0b57c9",
+    ground: "#063c7c",
     note: "Dreaming is the spark that ignites our potential. To “dream alive” means turning those aspirations into actions, setting goals, and consistently working towards them. It's about believing in your dreams and actively pursuing them, fostering growth and inspiring others along the way.",
     views: [
       view("dream-alive", 791, 874, "A figure in a cream knitted hat and large green coat, with three red roses in the pocket, on a dark blue ground"),
@@ -78,6 +83,7 @@ export const works: Work[] = [
     size: [70, 70],
     year: 2026,
     glow: "#8b55f5",
+    ground: "#5229ad",
     focus: 22,
     views: [
       view("regal-stillness", 841, 849, "A seated figure in a pink jacket and black trousers beside a bowl of green fruit, against violet"),
@@ -93,6 +99,7 @@ export const works: Work[] = [
     size: [72, 72],
     year: 2026,
     glow: "#c98f86",
+    ground: "#6d4a42",
     focus: 52,
     note: "When the unusual becomes a normal thing, then there's a default. There are so many lessons you must be willing to learn in this life. But I will advise you to keep peace and love on your top lists. We mustn't agree on some things based on individual differences, but then again, be benevolent not only to others but to yourself.",
     views: [
@@ -108,6 +115,7 @@ export const works: Work[] = [
     size: [68, 111],
     year: 2026,
     glow: "#5a57b8",
+    ground: "#36356f",
     focus: 45,
     note: "“One thing I ask from the Lord, this only do I seek: that I may dwell in the house of the Lord all the days of my life, to gaze on the beauty of the Lord and to seek him in his temple.” Psalm 27:4",
     views: [
@@ -123,6 +131,7 @@ export const works: Work[] = [
     size: [60, 107],
     year: 2026,
     glow: "#7a4dff",
+    ground: "#4a29ab",
     focus: 50,
     views: [
       view("eseoghene", 702, 1278, "A standing figure in a dark red cap, grey top and black trousers patterned with red tulips holds a yellow rosary"),
@@ -137,6 +146,7 @@ export const works: Work[] = [
     size: [69, 84],
     year: 2026,
     glow: "#a3921c",
+    ground: "#3d3810",
     focus: 62,
     views: [
       view("letter-to-myself", 842, 910, "A person writes in an open book by the light of a glowing yellow lamp"),
@@ -152,6 +162,7 @@ export const works: Work[] = [
     size: [107, 92],
     year: 2026,
     glow: "#a764ea",
+    ground: "#673a9b",
     focus: 78,
     views: [
       view("regal-stillness-ii", 835, 719, "A figure in a white top hat and orange jacket sits cross-legged in a blue chair, holding a staff, against lilac"),
@@ -166,6 +177,7 @@ export const works: Work[] = [
     medium: "Acrylic on paper",
     year: 2026,
     glow: "#6a63c4",
+    ground: "#3c3966",
     views: [
       view("ochuko", 881, 1020, "Portrait of a woman with a vast dark afro, pink lips and a red top against violet"),
       view("ochuko-2", 1080, 1080, "Close view of her face, lit warmly"),
