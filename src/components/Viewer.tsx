@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { details, works } from "@/works";
+import Picture from "./Picture";
 
 type Ctx = {
   open: (slug: string) => void;
@@ -42,8 +42,8 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
       {children}
       <dialog
         ref={dialog}
-        className={`viewer ${work?.pale ? "pale" : ""}`}
-        style={work ? { background: work.wall } : undefined}
+        className="viewer"
+        style={work ? ({ "--glow": work.glow } as React.CSSProperties) : undefined}
         aria-label={work ? work.title : undefined}
         onClose={() => setAt(null)}
         onKeyDown={(e) => {
@@ -55,13 +55,7 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
           <>
             <button className="viewer-close" onClick={() => dialog.current?.close()}>Close</button>
             <div className="viewer-stage">
-              <Image
-                key={work.views[at.view].src}
-                src={work.views[at.view].src}
-                width={work.views[at.view].w}
-                height={work.views[at.view].h}
-                alt={work.views[at.view].alt}
-              />
+              <Picture key={work.views[at.view].src} view={work.views[at.view]} eager />
             </div>
             <div className="viewer-side">
               <div className="viewer-text" aria-live="polite">
@@ -77,13 +71,13 @@ export function ViewerProvider({ children }: { children: ReactNode }) {
                     aria-pressed={i === at.view}
                     onClick={() => setAt({ ...at, view: i })}
                   >
-                    <Image src={v.src} width={v.w} height={v.h} alt="" />
+                    <Picture view={v} alt="" />
                   </button>
                 ))}
               </div>
               <div className="viewer-actions">
                 <a
-                  className="button"
+                  className="pill solid"
                   href="#enquire"
                   onClick={() => {
                     choose(work.title);

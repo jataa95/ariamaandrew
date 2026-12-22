@@ -1,6 +1,6 @@
 ## Images
 
-Never use the Vercel image optimiser. Keep `images.unoptimized: true` in `next.config.ts`, and resize and compress images (WebP) before adding them.
+Never use the Vercel image optimiser. Use plain `<img>` (see `src/components/Picture.tsx`), never `next/image`; keep `images.unoptimized: true` in `next.config.ts` as a backstop. Resize and compress images (WebP) before adding them.
 
 ## Content
 

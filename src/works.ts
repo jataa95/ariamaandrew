@@ -9,10 +9,8 @@ export type Work = {
   /** Width and height in cm, when the artist has given them. */
   size?: [number, number];
   year: number;
-  /** Room colour while the painting is in view, taken from its ground. */
-  wall: string;
-  /** Dark text, for pale walls. */
-  pale?: boolean;
+  /** Light the painting throws on the wall around it, taken from its ground. */
+  glow: string;
   /** The artist's own caption. */
   note?: string;
   views: View[];
@@ -32,7 +30,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [107, 138],
     year: 2026,
-    wall: "#1200ad",
+    glow: "#2a14ff",
     views: [
       view("vine", 829, 1083, "A tall woman in a wide-brimmed hat and long blue gown holds three red roses against a deep blue ground"),
       view("vine-2", 1080, 1335, "The woman in blue from the waist up, with hat, pearl pendant and roses"),
@@ -46,7 +44,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [92, 120],
     year: 2026,
-    wall: "#97202a",
+    glow: "#d9402f",
     views: [
       view("united-in-spirit", 817, 1080, "Four women in orange dresses and sheer dotted capes lean together against a red ground, one with an arm raised"),
       view("united-in-spirit-2", 1080, 1307, "Close view of the woman on the left and her sheer cape with green dots"),
@@ -61,7 +59,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [82, 92],
     year: 2026,
-    wall: "#04265c",
+    glow: "#0b57c9",
     note: "Dreaming is the spark that ignites our potential. To “dream alive” means turning those aspirations into actions, setting goals, and consistently working towards them. It's about believing in your dreams and actively pursuing them, fostering growth and inspiring others along the way.",
     views: [
       view("dream-alive", 791, 874, "A figure in a cream knitted hat and large green coat, with three red roses in the pocket, on a dark blue ground"),
@@ -77,7 +75,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [70, 70],
     year: 2026,
-    wall: "#643bbd",
+    glow: "#8b55f5",
     views: [
       view("regal-stillness", 841, 849, "A seated figure in a pink jacket and black trousers beside a bowl of green fruit, against violet"),
       view("regal-stillness-2", 1080, 1080, "Close view of the face, silver cross and pink lapels"),
@@ -91,8 +89,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [72, 72],
     year: 2026,
-    wall: "#c9c0ba",
-    pale: true,
+    glow: "#c98f86",
     note: "When the unusual becomes a normal thing, then there's a default. There are so many lessons you must be willing to learn in this life. But I will advise you to keep peace and love on your top lists. We mustn't agree on some things based on individual differences, but then again, be benevolent not only to others but to yourself.",
     views: [
       view("faith", 815, 756, "A woman in a red headscarf and gold hoop looks down, her violet and red robe marked with white blossoms"),
@@ -106,7 +103,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [68, 111],
     year: 2026,
-    wall: "#33335f",
+    glow: "#5a57b8",
     note: "“One thing I ask from the Lord, this only do I seek: that I may dwell in the house of the Lord all the days of my life, to gaze on the beauty of the Lord and to seek him in his temple.” Psalm 27:4",
     views: [
       view("the-psalmist", 876, 1309, "A woman in red plays the cello on a pale sofa, a violet book titled The Psalmist beside her"),
@@ -120,7 +117,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [60, 107],
     year: 2026,
-    wall: "#5b36c4",
+    glow: "#7a4dff",
     views: [
       view("eseoghene", 702, 1278, "A standing figure in a dark red cap, grey top and black trousers patterned with red tulips holds a yellow rosary"),
       view("eseoghene-2", 1080, 1440, "Close view of the face and dark red cap"),
@@ -133,7 +130,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [69, 84],
     year: 2026,
-    wall: "#181710",
+    glow: "#a3921c",
     views: [
       view("letter-to-myself", 842, 910, "A person writes in an open book by the light of a glowing yellow lamp"),
       view("letter-to-myself-2", 1080, 1148, "Close view of the lamp and the lit side of the figure"),
@@ -147,7 +144,7 @@ export const works: Work[] = [
     medium: "Acrylic on canvas",
     size: [107, 92],
     year: 2026,
-    wall: "#7442a8",
+    glow: "#a764ea",
     views: [
       view("regal-stillness-ii", 835, 719, "A figure in a white top hat and orange jacket sits cross-legged in a blue chair, holding a staff, against lilac"),
       view("regal-stillness-ii-2", 1080, 964, "Close view of the face and white top hat"),
@@ -160,7 +157,7 @@ export const works: Work[] = [
     title: "Ochuko",
     medium: "Acrylic on paper",
     year: 2026,
-    wall: "#443f80",
+    glow: "#6a63c4",
     views: [
       view("ochuko", 881, 1020, "Portrait of a woman with a vast dark afro, pink lips and a red top against violet"),
       view("ochuko-2", 1080, 1080, "Close view of her face, lit warmly"),
